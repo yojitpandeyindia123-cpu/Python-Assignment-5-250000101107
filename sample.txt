@@ -1,0 +1,5 @@
+Python is easy to learn.
+I am a student of CSE.
+We practice programming daily.
+My roll number is 25 and I scored 95 marks!
+Python has many useful libraries.
